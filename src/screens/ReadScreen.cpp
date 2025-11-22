@@ -1,0 +1,36 @@
+#include "Screen.h"
+#include "ReadScreen.h"
+#include "../bitmaps/read_bitmaps.h"
+#include "../utils/StatsHandler.h"
+#include <pgmspace.h>
+
+void ReadScreen::draw() {
+    display.clearDisplay();
+    display.drawBitmap(0, 0, epd_bitmap_allRead[currentFrame], 128, 128, 1);
+    display.display();
+}
+
+void ReadScreen::upAction() {
+    stats.addExperiencePoints(4 + 2 * currentFrame);
+    stats.addIntelligence(4 + 2 * currentFrame);
+    currentFrame = 0;
+    draw();
+}
+
+boolean ReadScreen::downAction() {
+    return true;
+}
+
+void ReadScreen::leftAction() {
+    if (currentFrame > 0) {
+        currentFrame--;
+    }
+    draw();
+}
+
+void ReadScreen::rightAction() {
+    if (currentFrame < epd_bitmap_allRead_LEN - 1) {
+        currentFrame++;
+    }
+    draw();
+}

@@ -1,0 +1,10 @@
+
+#ifndef AMIGO_ESP32_ASSETPROVIDER_H
+#define AMIGO_ESP32_ASSETPROVIDER_H
+
+
+class AssetProvider {
+};
+
+
+#endif //AMIGO_ESP32_ASSETPROVIDER_H
