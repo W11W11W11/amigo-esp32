@@ -1,5 +1,4 @@
 #include "NutritionScreen.h"
-#include "../bitmaps/food_bitmaps.h"
 #include <pgmspace.h>
 
 void NutritionScreen::draw() {

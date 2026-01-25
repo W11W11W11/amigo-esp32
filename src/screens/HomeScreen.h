@@ -1,8 +1,10 @@
 #include <climits>
 #pragma once
 #include "Screen.h"
-#include "../bitmaps/Stella.h"
+#include "../assets/Stella.h"
+#include "../assets/mark.h"
 #include "../utils/StatsHandler.h"
+
 
 class HomeScreen final : public Screen
 {

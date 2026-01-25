@@ -1,7 +1,7 @@
 #pragma once
 #include "Screen.h"
 #include "../utils/StatsHandler.h"
-#include "../bitmaps/mark_social.h"
+#include "../assets/mark_social.h"
 
 class SocialScreen final : public Screen
 {

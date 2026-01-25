@@ -1,6 +1,5 @@
 #include "Screen.h"
 #include "ReadScreen.h"
-#include "../bitmaps/read_bitmaps.h"
 #include "../utils/StatsHandler.h"
 #include <pgmspace.h>
 

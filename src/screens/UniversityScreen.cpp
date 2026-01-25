@@ -1,5 +1,4 @@
 #include "UniversityScreen.h"
-#include "../bitmaps/university_bitmaps.h"
 #include <pgmspace.h>
 
 void UniversityScreen::draw() {

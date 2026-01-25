@@ -1,6 +1,6 @@
 #pragma once
 #include "Screen.h"
-#include "../bitmaps/fitness_bitmap.h"
+#include "../assets/fitness_bitmap.h"
 #include "../utils/StatsHandler.h"
 
 class FitnessScreen final : public Screen

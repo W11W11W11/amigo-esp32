@@ -1,6 +1,5 @@
 #include "HomeScreen.h"
 #include <pgmspace.h>
-#include "../bitmaps/mark.h"
 
 void HomeScreen::draw() {
     display.clearDisplay();
