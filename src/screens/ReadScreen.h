@@ -1,7 +1,6 @@
 #pragma once
 #include "Screen.h"
 #include "../utils/StatsHandler.h"
-#include "../assets/read_bitmaps.h"
 
 class ReadScreen final : public Screen
 {

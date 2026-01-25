@@ -1,7 +1,6 @@
 #pragma once
 #include "Screen.h"
 #include "../utils/StatsHandler.h"
-#include "../assets/food_bitmaps.h"
 
 class NutritionScreen final : public Screen {
 public:
