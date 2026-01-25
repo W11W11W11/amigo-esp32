@@ -36,10 +36,12 @@ void setup() {
     Serial.begin(115200);
 
     SPI.begin();
-    if (!display->begin()) {
+    if (!display->begin(0x3C, true)) {
         Serial.println("Display init failed");
         while (1);
     }
+    display->oled_command(0xD5);
+
     statsHandler->begin();
 
     initScreenManager(display, statsHandler,assetProvider);

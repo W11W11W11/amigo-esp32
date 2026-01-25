@@ -2,7 +2,8 @@
 #include <Adafruit_SH110X.h>
 #include <limits.h>
 #include "utils/StatsHandler.h"
-#include "utils/ScreenType.h"
+#include "utils/enums/ScreenType.h"
+#include "utils/AssetProvider.h"
 
 class Screen
 {

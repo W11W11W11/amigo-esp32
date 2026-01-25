@@ -1042,8 +1042,8 @@ const unsigned char epd_bitmap_food_0295[] PROGMEM = {
     0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff};
 
 // Array of all bitmaps for convenience. (Total bytes used to store images in PROGMEM = 16512)
-const int epd_bitmap_allFood_LEN = 8;
-const unsigned char *epd_bitmap_allFood[8] = {
+constexpr int epd_bitmap_allFood_LEN = 8;
+inline const unsigned char *epd_bitmap_allFood[8] = {
     epd_bitmap_food_0290,
     epd_bitmap_food_0291,
     epd_bitmap_food_0292,

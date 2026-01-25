@@ -654,8 +654,8 @@ const unsigned char epd_bitmap_read_0302[] PROGMEM = {
     0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff};
 
 // Array of all bitmaps for convenience. (Total bytes used to store images in PROGMEM = 10320)
-const int epd_bitmap_allRead_LEN = 5;
-const unsigned char *epd_bitmap_allRead[5] = {
+constexpr int epd_bitmap_allRead_LEN = 5;
+inline const unsigned char *epd_bitmap_allRead[5] = {
     epd_bitmap_read_0298,
     epd_bitmap_read_0299,
     epd_bitmap_read_0300,
