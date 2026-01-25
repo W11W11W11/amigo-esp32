@@ -3,7 +3,7 @@
 
 void HomeScreen::draw() {
     display.clearDisplay();
-    display.drawBitmap(0, 0, epd_bitmap_allMark[currentFrame], 128, 128, 1);
+    display.drawBitmap(0, 0, assetProvider.getIdleBitmap(ScreenType::Home, currentFrame, SkinType::NORMAL), 128, 128, 1);
 
     const int level = stats.getLevel();
 

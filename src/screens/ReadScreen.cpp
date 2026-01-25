@@ -5,7 +5,7 @@
 
 void ReadScreen::draw() {
     display.clearDisplay();
-    display.drawBitmap(0, 0, epd_bitmap_allRead[currentFrame], 128, 128, 1);
+    display.drawBitmap(0, 0, assetProvider.getIdleBitmap(ScreenType::Read, currentFrame), 128, 128, 1);
     display.display();
 }
 
@@ -28,7 +28,7 @@ void ReadScreen::leftAction() {
 }
 
 void ReadScreen::rightAction() {
-    if (currentFrame < epd_bitmap_allRead_LEN - 1) {
+    if (currentFrame < assetProvider.getBitmapSize(ScreenType::Read) - 1) {
         currentFrame++;
     }
     draw();

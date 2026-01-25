@@ -1,4 +1,6 @@
-// 'mark', 128x128px
+#pragma once
+#include <Arduino.h>
+
 const unsigned char epd_bitmap_mark[] PROGMEM = {
 	0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff,
 	0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff, 0xff,
@@ -393,8 +395,8 @@ const unsigned char epd_bitmap_mark_snow[] PROGMEM = {
 };
 
 // Array of all bitmaps for convenience. (Total bytes used to store images in PROGMEM = 6192)
-const int epd_bitmap_allMark_LEN = 3;
-inline const unsigned char *epd_bitmap_allMark[3] = {
+constexpr int epd_bitmap_allMark_LEN = 3;
+inline const unsigned char *epd_bitmap_allMark[epd_bitmap_allMark_LEN] = {
 	epd_bitmap_mark,
 	epd_bitmap_mark_jedi,
 	epd_bitmap_mark_snow

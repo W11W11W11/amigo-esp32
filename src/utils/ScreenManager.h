@@ -5,11 +5,12 @@
 #include <memory>
 #include "../screens/Screen.h"
 #include "./StatsHandler.h"
-#include "./utils/ScreenType.h"
+#include "enums/ScreenType.h"
 
 extern ScreenType currentScreenType;
 
-void initScreenManager(const std::shared_ptr<Adafruit_SH1107> &display, const std::shared_ptr<StatsHandler> &stats);
+void initScreenManager(const std::shared_ptr<Adafruit_SH1107> &display, const std::shared_ptr<StatsHandler> &stats, const
+std::shared_ptr<AssetProvider> &assetProvider);
 
 std::unique_ptr<Screen> initHomeScreen();
 std::unique_ptr<Screen> switchLeft();

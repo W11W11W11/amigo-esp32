@@ -3,7 +3,7 @@
 
 void FitnessScreen::draw() {
     display.clearDisplay();
-    display.drawBitmap(0, 0, epd_bitmap_allFitness[currentFrame], 128, 128, 1);
+    display.drawBitmap(0, 0, assetProvider.getIdleBitmap(ScreenType::Fitness, currentFrame), 128, 128, 1);
     display.display();
 }
 
@@ -26,7 +26,7 @@ void FitnessScreen::leftAction() {
 }
 
 void FitnessScreen::rightAction() {
-    if (currentFrame < epd_bitmap_allFitness_LEN - 1) {
+    if (currentFrame < assetProvider.getBitmapSize(ScreenType::Fitness) - 1) {
         currentFrame++;
     }
     draw();

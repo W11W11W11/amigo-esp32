@@ -12,14 +12,18 @@
 #define TFT_DC 21
 #define TFT_RST 22
 
+auto character = CharacterType::Stella;
+
 std::shared_ptr<Adafruit_SH1107> display = std::make_shared<Adafruit_SH1107>(128, 128, &SPI, TFT_DC, TFT_RST, TFT_CS);
 std::shared_ptr<StatsHandler> statsHandler = std::make_shared<StatsHandler>();
+std::shared_ptr<AssetProvider> assetProvider = std::make_shared<AssetProvider>(character);
 
 ButtonHandler buttonUp(15);
 ButtonHandler buttonDown(2);
 ButtonHandler buttonRight(27);
 
 std::unique_ptr<Screen> currentScreen;
+
 
 int frame = 0;
 unsigned long lastFrameChange = 0;
@@ -38,7 +42,7 @@ void setup() {
     }
     statsHandler->begin();
 
-    initScreenManager(display, statsHandler);
+    initScreenManager(display, statsHandler,assetProvider);
 
     currentScreen = initHomeScreen();
     currentScreen->draw();
