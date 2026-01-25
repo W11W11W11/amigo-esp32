@@ -1,5 +1,6 @@
 #include "NutritionScreen.h"
 #include <pgmspace.h>
+#include "../assets/food_bitmaps.h"
 
 void NutritionScreen::draw() {
     display.clearDisplay();

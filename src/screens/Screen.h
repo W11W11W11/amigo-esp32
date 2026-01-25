@@ -1,9 +1,8 @@
 #pragma once
 #include <Adafruit_SH110X.h>
 #include <limits.h>
-#include "../utils/StatsHandler.h"
-#include "../utils/enums/ScreenType.h"
-#include "utils/AssetProvider.h"
+#include "utils/StatsHandler.h"
+#include "utils/ScreenType.h"
 
 class Screen
 {

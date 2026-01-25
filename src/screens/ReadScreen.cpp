@@ -2,6 +2,7 @@
 #include "ReadScreen.h"
 #include "../utils/StatsHandler.h"
 #include <pgmspace.h>
+#include "../assets/read_bitmaps.h"
 
 void ReadScreen::draw() {
     display.clearDisplay();
