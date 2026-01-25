@@ -1,6 +1,6 @@
 #include "ButtonHandler.h"
 
-ButtonHandler::ButtonHandler(int pin)
+ButtonHandler::ButtonHandler(const int pin)
   : pin(pin) {}
 
 void ButtonHandler::begin() const {
@@ -8,8 +8,7 @@ void ButtonHandler::begin() const {
 }
 
 bool ButtonHandler::isPressed() {
-  bool current = digitalRead(pin);
-  if (current == HIGH && !wasPressed) {
+  if (const bool current = digitalRead(pin); current == HIGH && !wasPressed) {
     wasPressed = true;
     return true;
   } else if (current == LOW && wasPressed) {

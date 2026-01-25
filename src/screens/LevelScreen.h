@@ -4,8 +4,8 @@
 
 class LevelScreen final : public Screen {
 public:
-  LevelScreen(Adafruit_SH1107 &display, StatsHandler &stats, const int interval = INT_MAX)
-    : Screen(display, stats, interval, ScreenType::Level){}
+  LevelScreen(Adafruit_SH1107 &display, StatsHandler &stats,AssetProvider &asset_provider,  const int interval = INT_MAX)
+    : Screen(display, stats, asset_provider, interval, ScreenType::Level){}
   void draw() override;
   void upAction() override;
   boolean downAction() override;

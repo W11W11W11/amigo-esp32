@@ -5,38 +5,38 @@ void StatsHandler::begin()
     storage.begin();
 }
 
-void StatsHandler::addExperiencePoints(int points)
+void StatsHandler::addExperiencePoints(const int points)
 {
     updateStat("exP", points, 0, INT_MAX);
 }
-void StatsHandler::decreaseExperiencePoints(int points)
+void StatsHandler::decreaseExperiencePoints(const int points)
 {
     updateStat("exP", -points, 0, INT_MAX);
 }
 
-void StatsHandler::addHealth(int points)
+void StatsHandler::addHealth(const int points)
 {
     updateStat("health", points, 0, 100);
 }
-void StatsHandler::decreaseHealth(int points)
+void StatsHandler::decreaseHealth(const int points)
 {
     updateStat("health", -points, 0, 100);
 }
 
-void StatsHandler::addSocial(int points)
+void StatsHandler::addSocial(const int points)
 {
     updateStat("social", points, 0, 100);
 }
-void StatsHandler::decreaseSocial(int points)
+void StatsHandler::decreaseSocial(const int points)
 {
     updateStat("social", -points, 0, 100);
 }
 
-void StatsHandler::addIntelligence(int points)
+void StatsHandler::addIntelligence(const int points)
 {
     updateStat("intelligence", points, 0, 100);
 }
-void StatsHandler::decreaseIntelligence(int points)
+void StatsHandler::decreaseIntelligence(const int points)
 {
     updateStat("intelligence", -points, 0, 100);
 }

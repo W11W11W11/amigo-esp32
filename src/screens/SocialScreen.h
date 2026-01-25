@@ -1,12 +1,11 @@
 #pragma once
 #include "Screen.h"
 #include "../utils/StatsHandler.h"
-#include "../assets/mark_social.h"
 
 class SocialScreen final : public Screen
 {
 public:
-  SocialScreen(Adafruit_SH1107 &display, StatsHandler &stats, const int interval = INT_MAX) : Screen(display, stats, interval, ScreenType::Social){ updateFrame(); }
+  SocialScreen(Adafruit_SH1107 &display, StatsHandler &stats, AssetProvider &asset_provider, const int interval = INT_MAX) : Screen(display, stats, asset_provider, interval, ScreenType::Social){ updateFrame(); }
   void draw() override;
   void upAction() override;
   boolean downAction() override;

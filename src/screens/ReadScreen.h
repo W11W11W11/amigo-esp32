@@ -5,7 +5,7 @@
 class ReadScreen final : public Screen
 {
 public:
-  ReadScreen(Adafruit_SH1107 &display, StatsHandler &stats) : Screen(display, stats, INT_MAX,ScreenType::Read){}
+  ReadScreen(Adafruit_SH1107 &display, StatsHandler &stats, AssetProvider &asset_provider) : Screen(display, stats, asset_provider, INT_MAX,ScreenType::Read){}
   void draw() override;
   void upAction() override;
   boolean downAction() override;

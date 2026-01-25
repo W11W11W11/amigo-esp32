@@ -3,7 +3,7 @@
 
 void UniversityScreen::draw() {
     display.clearDisplay();
-    display.drawBitmap(0, 0, epd_bitmap_allUniversity[currentFrame], 128, 128, 1);
+    display.drawBitmap(0, 0, assetProvider.getIdleBitmap(ScreenType::University, currentFrame), 128, 128, 1);
     display.display();
 }
 
@@ -26,7 +26,7 @@ void UniversityScreen::leftAction() {
 }
 
 void UniversityScreen::rightAction() {
-    if (currentFrame < epd_bitmap_allUniversity_LEN - 1) {
+    if (currentFrame < assetProvider.getBitmapSize(ScreenType::University) - 1) {
         currentFrame++;
     }
     draw();
